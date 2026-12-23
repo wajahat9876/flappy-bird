@@ -1,50 +1,44 @@
-# Welcome to your Expo app 👋
+# Flappy Bird Style Game (React Native)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A Flappy Bird style 2D mobile game built with React Native, Expo and React Native Skia. It is a personal project to explore real-time game development in React Native.
 
-## Get started
+![Gameplay screenshots](docs/preview.png)
 
-1. Install dependencies
+## How to play
 
-   ```bash
-   npm install
-   ```
+- Tap the screen to make the bird jump.
+- Fly through the gap between the pipes to score a point.
+- Hitting a pipe, the ground or the top of the screen ends the game.
+- Tap again to restart.
 
-2. Start the app
+## Features
 
-   ```bash
-    npx expo start
-   ```
+- Gravity and jump physics
+- Bird rotation based on its speed
+- Moving pipes at random heights
+- Collision detection for pipes and ground
+- Live score and tap to restart
 
-In the output, you'll find options to open the app in a
+## Tech
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- [React Native](https://reactnative.dev) 0.74 with [Expo](https://expo.dev) SDK 51 and Expo Router
+- [React Native Skia](https://shopify.github.io/react-native-skia/) for drawing
+- [Reanimated](https://docs.swmansion.com/react-native-reanimated/) for the game loop and animations
+- [Gesture Handler](https://docs.swmansion.com/react-native-gesture-handler/) for touch input
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+The game code is in [`app/index.js`](app/index.js).
 
-## Get a fresh project
+## Run it locally
 
-When you're ready, run:
+You need Node.js, Yarn, and Android Studio or Xcode.
 
 ```bash
-npm run reset-project
+git clone https://github.com/wajahat9876/flappy-bird.git
+cd flappy-bird
+yarn install
+npx expo run:android   # or: npx expo run:ios
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Note
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+This is a learning project inspired by the original Flappy Bird and is not affiliated with it.
